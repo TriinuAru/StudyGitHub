@@ -12,3 +12,5 @@ Projekti eesmärk
 
 Projekt aitab mul õppida GitHubi paremini kasutama.
 
+Piirang
+Väga aus piirang
